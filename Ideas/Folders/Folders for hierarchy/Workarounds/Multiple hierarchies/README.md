@@ -11,3 +11,5 @@ Then you put a link to it in another hierarchy, to avoid duplication.
 Potentially, eventually another hierarchy note can evolve independently if it has content that is not applicable to the main hierarchy.
 
 Or maybe, eventually the note hierarchies change their roles and another one becomes a main one and vice versa.
+
+The same need, met with links instead of folders, is the [Map of Content](<../../../../Index notes/Map of Content/README.md>) idea.
