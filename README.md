@@ -33,7 +33,7 @@ Building a PKMS is overwhelming. There are countless organizational approaches, 
 
 | Project | Features | How `PKMS Design Ideas` differs |
 | --- | --- | --- |
-| [`Johnny.Decimal`](https://johnnydecimal.com/) | One filing system: up to 10 areas of up to 10 categories; a numeric ID such as `12.03` for every item; tool-agnostic | Covers part of `Johnny.Decimal`: compares several folder and ID choices side by side instead of prescribing one; omits: a numbering scheme |
+| [`Johnny.Decimal`](https://johnnydecimal.com/) | One filing system: up to 10 areas of up to 10 categories; a numeric ID such as `12.03` for every item; tool-agnostic | Covers part of `Johnny.Decimal`: its numbered areas, categories and IDs as one idea, Numbered folders, beside other folder and ID choices; omits: its reserved numbers and expansion rules |
 | [`Obsidian Hub`](https://github.com/community-archive/obsidian-hub) | Archived community vault; plugins by category; showcase vaults such as a PARA starter kit; short concept notes on PARA and Zettelkasten | Covers part of `Obsidian Hub`: one vault of organization choices, each with pros, cons and working example notes; omits: plugin catalogue, community news |
 | [`PARA Method`](https://fortelabs.com/blog/para/) | One filing system: Projects, Areas, Resources and Archives, sorted by how actionable a note is | Covers part of `PARA Method`: compares structures by trade-off rather than recommending one; omits: an actionability-based taxonomy |
 
