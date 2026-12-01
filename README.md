@@ -1,5 +1,8 @@
 # PKMS Design Ideas
 
+> [!NOTE]
+> This repository is archived. It is being rebuilt from the ground up, likely as an interactive Obsidian vault, and will be published again when it is ready.
+
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/mnaoumov)
 
 A curated collection of design patterns for organizing Personal Knowledge Management Systems (PKMS), helping you choose the right approach for your needs.
