@@ -1,0 +1,121 @@
+filters:
+  and:
+    - file.inFolder("Designs")
+properties:
+  file.name:
+    displayName: Design
+  note.area:
+    displayName: Area
+  note.chooseIf:
+    displayName: Choose it if
+  note.optimizes:
+    displayName: Good at
+  note.costs:
+    displayName: Costs
+  note.upkeep:
+    displayName: Upkeep
+  note.browsableWithoutApp:
+    displayName: Browsable in a file manager
+  note.manyPlaces:
+    displayName: One note in many places
+  note.stablePath:
+    displayName: Path stays put
+  note.standardMarkdown:
+    displayName: Standard Markdown
+  note.readableWithSpaces:
+    displayName: Spaces stay readable
+  note.survivesMoveWithoutApp:
+    displayName: Survives a move made outside the app
+  note.needsTool:
+    displayName: Needs a tool
+  note.authorsChoice:
+    displayName: Author's choice
+  note.myRating:
+    displayName: My rating
+views:
+  - type: table
+    name: All designs
+    groupBy:
+      property: note.area
+      direction: ASC
+    order:
+      - file.name
+      - note.chooseIf
+      - note.optimizes
+      - note.costs
+      - note.upkeep
+      - note.authorsChoice
+      - note.myRating
+    rowHeight: tall
+  - type: table
+    name: Folders
+    filters:
+      and:
+        - area == "Folders"
+    order:
+      - file.name
+      - note.chooseIf
+      - note.browsableWithoutApp
+      - note.manyPlaces
+      - note.stablePath
+      - note.upkeep
+      - note.authorsChoice
+      - note.myRating
+    rowHeight: tall
+  - type: table
+    name: Index notes
+    filters:
+      and:
+        - area == "Index notes"
+    order:
+      - file.name
+      - note.chooseIf
+      - note.browsableWithoutApp
+      - note.manyPlaces
+      - note.upkeep
+      - note.myRating
+    rowHeight: tall
+  - type: table
+    name: Link style
+    filters:
+      and:
+        - area == "Link style"
+    order:
+      - file.name
+      - note.chooseIf
+      - note.standardMarkdown
+      - note.readableWithSpaces
+      - note.survivesMoveWithoutApp
+      - note.authorsChoice
+      - note.myRating
+    rowHeight: tall
+  - type: table
+    name: Unique IDs
+    filters:
+      and:
+        - area == "Unique IDs"
+    order:
+      - file.name
+      - note.chooseIf
+      - note.needsTool
+      - note.upkeep
+      - note.authorsChoice
+      - note.myRating
+    rowHeight: tall
+  - type: table
+    name: My shortlist
+    filters:
+      and:
+        - myRating > 0
+    groupBy:
+      property: note.area
+      direction: ASC
+    order:
+      - file.name
+      - note.myRating
+      - note.optimizes
+      - note.costs
+    sort:
+      - property: note.myRating
+        direction: DESC
+    rowHeight: tall
