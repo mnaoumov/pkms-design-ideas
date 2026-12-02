@@ -1,36 +1,29 @@
 # PKMS Design Ideas
 
-> [!NOTE]
-> This repository is archived. It is being rebuilt from the ground up, likely as an interactive Obsidian vault, and will be published again when it is ready.
-
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/mnaoumov)
 
-A curated collection of design patterns for organizing Personal Knowledge Management Systems (PKMS), helping you choose the right approach for your needs.
+An [Obsidian](https://obsidian.md/) vault for choosing how to organize your notes. You try each design instead of only reading about it.
 
-## 🎯 What Problem This Solves
+## What problem this solves
 
-Building a PKMS is overwhelming. There are countless organizational approaches, each with trade-offs that aren't immediately obvious. This repository provides:
+There are many ways to organize notes, and each one has costs you notice only after you use it for a while. Here the same few notes are organized by each folder and index design, so you can compare the designs side by side in a few minutes.
 
-- **Clear comparisons** of different organizational strategies.
-- **Working examples** you can try immediately.
-- **Practical guidance** on when to use each approach.
-- **Real-world considerations** like tool compatibility and maintenance.
+## How to use it
 
-## 👥 Who This Is For
+1. [Download the vault](https://github.com/mnaoumov/pkms-design-ideas/archive/refs/heads/main.zip) and unzip it, or clone this repository.
+2. In Obsidian, choose **Open folder as vault** and select that folder.
+3. Open [Start here](<./Start here.md>).
 
-- **Researchers** organizing academic notes and references.
-- **Students** managing course materials and study notes.
-- **Engineers** documenting technical decisions and learnings.
-- **Writers** structuring ideas and research.
-- **Anyone** building a personal knowledge base.
+You need Obsidian 1.10 or later, because the comparison tables use its Bases core plugin. No community plugin is needed. You can read the notes here on GitHub too, but without the tables.
 
-## 🚀 Quick Start
+## What is inside
 
-1. **Browse the ideas**: [Start here →](<./Ideas/README.md>)
-2. **Try examples**: Each idea includes working examples you can explore.
-3. **Choose your approach**: Compare the pros and cons to find what fits your needs.
+1. [Folders](<./Areas/Folders.md>): where a note lives.
+2. [Index notes](<./Areas/Index notes.md>): how you browse to a note.
+3. [Link style](<./Areas/Link style.md>): how one note points to another.
+4. [Unique IDs](<./Areas/Unique IDs.md>): whether a note needs an ID besides its path.
 
-**💡 Pro tip**: You can clone this repository and open it as a vault in Obsidian to explore the examples interactively!
+Each design has a note with its trade-offs and a few tasks to try, and an example folder to try them in. You rate the designs as you go, and the vault makes [your shortlist](<./My shortlist.md>).
 
 ## See also
 
@@ -47,6 +40,14 @@ Last searched for similar projects on 2026-11-27.
 Open issues through the [issue forms](https://github.com/mnaoumov/pkms-design-ideas/issues/new/choose), not as blank issues.
 
 Filing from the CLI or the API (`gh issue create --body`, or an AI agent filing for you) skips the form, and `gh issue create --template` cannot load an issue form. In that case, open the matching form in [`.github/ISSUE_TEMPLATE/`](https://github.com/mnaoumov/pkms-design-ideas/tree/HEAD/.github/ISSUE_TEMPLATE), copy every field as a `### <label>` heading in the form's order, and fill in each one. Always state the version you used and your operating system.
+
+## Support
+
+<!-- markdownlint-disable MD033 -->
+
+<a href="https://www.buymeacoffee.com/mnaoumov" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="60" width="217"></a>
+
+<!-- markdownlint-enable MD033 -->
 
 ## License
 
