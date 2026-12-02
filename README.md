@@ -4,6 +4,8 @@
 
 An [Obsidian](https://obsidian.md/) vault for choosing how to organize your notes. You try each design instead of only reading about it.
 
+![The Folders note: four designs compared in a table, with a column for your rating](<./images/folders.png>)
+
 ## What problem this solves
 
 There are many ways to organize notes, and each one has costs you notice only after you use it for a while. Here the same few notes are organized by each folder and index design, so you can compare the designs side by side in a few minutes.

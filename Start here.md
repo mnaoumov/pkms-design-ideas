@@ -8,7 +8,7 @@ The same six notes are organized again and again, once per design: three about t
 
 1. Pick an area below. Each one is a question you have to answer for your own vault.
 2. Compare the designs in its table.
-3. Open a design and do its **Try it** steps in the example folder. Every folder and index design has the same three tasks: find a note, add a note, change a note's subject.
+3. Open a design and do its **Try it** steps in the example folder. Every folder and index design has the same three kinds of task: find a note, add a note and change something.
 4. Give it a number from 1 to 5 in **My rating**, right in the table.
 5. Read [your shortlist](<./My shortlist.md>).
 

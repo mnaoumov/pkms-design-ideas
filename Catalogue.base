@@ -15,9 +15,9 @@ properties:
   note.upkeep:
     displayName: Upkeep
   note.browsableWithoutApp:
-    displayName: Browsable in a file manager
+    displayName: No app needed
   note.manyPlaces:
-    displayName: One note in many places
+    displayName: Many places
   note.stablePath:
     displayName: Path stays put
   note.standardMarkdown:
@@ -25,7 +25,7 @@ properties:
   note.readableWithSpaces:
     displayName: Spaces stay readable
   note.survivesMoveWithoutApp:
-    displayName: Survives a move made outside the app
+    displayName: Survives an outside move
   note.needsTool:
     displayName: Needs a tool
   note.authorsChoice:
@@ -40,13 +40,13 @@ views:
       direction: ASC
     order:
       - file.name
+      - note.myRating
       - note.chooseIf
       - note.optimizes
       - note.costs
       - note.upkeep
       - note.authorsChoice
-      - note.myRating
-    rowHeight: tall
+    rowHeight: medium
   - type: table
     name: Folders
     filters:
@@ -54,14 +54,14 @@ views:
         - area == "Folders"
     order:
       - file.name
+      - note.myRating
       - note.chooseIf
       - note.browsableWithoutApp
       - note.manyPlaces
       - note.stablePath
       - note.upkeep
       - note.authorsChoice
-      - note.myRating
-    rowHeight: tall
+    rowHeight: medium
   - type: table
     name: Index notes
     filters:
@@ -69,12 +69,12 @@ views:
         - area == "Index notes"
     order:
       - file.name
+      - note.myRating
       - note.chooseIf
       - note.browsableWithoutApp
       - note.manyPlaces
       - note.upkeep
-      - note.myRating
-    rowHeight: tall
+    rowHeight: medium
   - type: table
     name: Link style
     filters:
@@ -82,13 +82,13 @@ views:
         - area == "Link style"
     order:
       - file.name
+      - note.myRating
       - note.chooseIf
       - note.standardMarkdown
       - note.readableWithSpaces
       - note.survivesMoveWithoutApp
       - note.authorsChoice
-      - note.myRating
-    rowHeight: tall
+    rowHeight: medium
   - type: table
     name: Unique IDs
     filters:
@@ -96,12 +96,12 @@ views:
         - area == "Unique IDs"
     order:
       - file.name
+      - note.myRating
       - note.chooseIf
       - note.needsTool
       - note.upkeep
       - note.authorsChoice
-      - note.myRating
-    rowHeight: tall
+    rowHeight: medium
   - type: table
     name: My shortlist
     filters:
@@ -118,4 +118,4 @@ views:
     sort:
       - property: note.myRating
         direction: DESC
-    rowHeight: tall
+    rowHeight: medium

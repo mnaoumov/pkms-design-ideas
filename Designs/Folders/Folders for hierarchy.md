@@ -25,7 +25,7 @@ Open the example: [Books/J.K. Rowling](<../../Examples/Folders for hierarchy/Boo
 
 - [ ] **Find:** without opening a note, find who wrote the first Harry Potter book.
 - [ ] **Add:** add a note for the second book.
-- [ ] **Change:** you decide the essay is about computing, not reading. Move it. Which links pointed at it, and did they follow?
+- [ ] **Change:** you decide the review belongs with its book. Move it out of `Tasks`. Did the link inside it follow?
 
 ## Pros
 
