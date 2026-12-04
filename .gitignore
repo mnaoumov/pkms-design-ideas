@@ -1,0 +1,4 @@
+.obsidian/*
+!.obsidian/app.json
+!.obsidian/types.json
+.trash/

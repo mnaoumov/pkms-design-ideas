@@ -1,0 +1,10 @@
+{
+  "types": {
+    "area": "text",
+    "authorsChoice": "checkbox",
+    "chooseIf": "text",
+    "costs": "multitext",
+    "myRating": "number",
+    "optimizes": "multitext"
+  }
+}
